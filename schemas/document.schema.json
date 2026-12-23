@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GTU Academic Document Manifest",
+  "type": "object",
+  "required": [
+    "documentId",
+    "category",
+    "title",
+    "sourceId",
+    "sourceUrl",
+    "sourceType",
+    "mimeType",
+    "verificationStatus",
+    "publicationStatus",
+    "version",
+    "discoveredAt",
+    "updatedAt"
+  ],
+  "properties": {
+    "documentId": { "type": "string", "minLength": 1 },
+    "category": {
+      "type": "string",
+      "enum": ["question_paper", "timetable", "arrears", "syllabus", "circular", "academic_calendar"]
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "branchId": { "type": ["string", "null"] },
+    "semester": { "type": ["integer", "null"], "minimum": 1, "maximum": 8 },
+    "subjectCode": { "type": ["string", "null"] },
+    "academicYear": { "type": ["integer", "null"], "minimum": 2008, "maximum": 2100 },
+    "examSession": { "type": ["string", "null"], "enum": ["summer", "winter", "special", null] },
+    "sourceId": { "type": "string", "minLength": 1 },
+    "sourceUrl": { "type": "string", "format": "uri" },
+    "sourceType": { "type": "string", "enum": ["official_mirror", "external_link"] },
+    "r2ObjectKey": { "type": ["string", "null"] },
+    "publicUrl": { "type": "string", "format": "uri" },
+    "sha256": { "type": ["string", "null"], "pattern": "^[a-fA-F0-9]{64}$" },
+    "fileSize": { "type": ["integer", "null"], "minimum": 0 },
+    "mimeType": { "type": "string", "minLength": 1 },
+    "verificationStatus": { "type": "string", "enum": ["pending", "verified", "rejected"] },
+    "publicationStatus": { "type": "string", "enum": ["draft", "quarantined", "published", "superseded", "archived"] },
+    "version": { "type": "integer", "minimum": 1 }
+  }
+}

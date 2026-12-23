@@ -1,0 +1,68 @@
+[
+  {
+    "sourceId": "gtu-main-circulars",
+    "name": "GTU Main Circulars",
+    "domain": "www.gtu.ac.in",
+    "url": "https://www.gtu.ac.in/Circular.aspx",
+    "supportedCategories": ["circular", "arrears", "timetable"],
+    "pollingIntervalHours": 6,
+    "permissionStatus": "link_only",
+    "autoPublishEnabled": false,
+    "isActive": true
+  },
+  {
+    "sourceId": "gtu-academic-circulars",
+    "name": "GTU Academic Circulars",
+    "domain": "www.gtu.ac.in",
+    "url": "https://www.gtu.ac.in/Academic/Circular.aspx",
+    "supportedCategories": ["circular", "academic_calendar"],
+    "pollingIntervalHours": 6,
+    "permissionStatus": "link_only",
+    "autoPublishEnabled": false,
+    "isActive": true
+  },
+  {
+    "sourceId": "gtu-exam-timetables",
+    "name": "GTU Examination Timetable Portal",
+    "domain": "timetable.gtu.ac.in",
+    "url": "https://timetable.gtu.ac.in/",
+    "supportedCategories": ["timetable", "arrears"],
+    "pollingIntervalHours": 6,
+    "permissionStatus": "link_only",
+    "autoPublishEnabled": false,
+    "isActive": true
+  },
+  {
+    "sourceId": "gtu-syllabus-portal",
+    "name": "GTU Syllabus & Teaching Scheme",
+    "domain": "sgs.gtu.ac.in",
+    "url": "https://sgs.gtu.ac.in/",
+    "supportedCategories": ["syllabus"],
+    "pollingIntervalHours": 24,
+    "permissionStatus": "link_only",
+    "autoPublishEnabled": false,
+    "isActive": true
+  },
+  {
+    "sourceId": "gtu-academic-calendar",
+    "name": "GTU Academic Calendar",
+    "domain": "www.gtu.ac.in",
+    "url": "https://www.gtu.ac.in/AcademicCalendar.aspx",
+    "supportedCategories": ["academic_calendar"],
+    "pollingIntervalHours": 24,
+    "permissionStatus": "link_only",
+    "autoPublishEnabled": false,
+    "isActive": true
+  },
+  {
+    "sourceId": "gtu-results-portal",
+    "name": "GTU Official Results Portal",
+    "domain": "www.gtu.ac.in",
+    "url": "https://www.gtu.ac.in/result.aspx",
+    "supportedCategories": ["circular"],
+    "pollingIntervalHours": 24,
+    "permissionStatus": "link_only",
+    "autoPublishEnabled": false,
+    "isActive": true
+  }
+]

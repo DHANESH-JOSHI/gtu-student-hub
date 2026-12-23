@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GTU Examination Timetable Manifest",
+  "type": "object",
+  "required": [
+    "timetableId",
+    "examinationCategory",
+    "branchId",
+    "semester",
+    "academicYear",
+    "session",
+    "subjectEntries",
+    "sourceDocumentId",
+    "officialPdfUrl",
+    "version",
+    "supersededStatus",
+    "verificationStatus"
+  ],
+  "properties": {
+    "timetableId": { "type": "string", "minLength": 1 },
+    "examinationCategory": { "type": "string", "enum": ["regular", "arrears"] },
+    "branchId": { "type": "string", "minLength": 1 },
+    "semester": { "type": "integer", "minimum": 1, "maximum": 8 },
+    "academicYear": { "type": "integer", "minimum": 2008, "maximum": 2100 },
+    "session": { "type": "string", "enum": ["summer", "winter", "special"] },
+    "version": { "type": "integer", "minimum": 1 },
+    "supersededStatus": { "type": "string", "enum": ["current", "superseded"] },
+    "verificationStatus": { "type": "string", "enum": ["pending", "verified", "rejected"] }
+  }
+}

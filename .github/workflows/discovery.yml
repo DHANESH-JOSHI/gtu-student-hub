@@ -1,0 +1,38 @@
+name: GTU Document Discovery
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      sourceId:
+        description: 'Optional specific sourceId to poll'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  discover-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validate manifests and run ingestion tests
+        run: |
+          node scripts/validate-manifests.mjs
+          node --test tests/ingestion.test.mjs
+
+      - name: Run GTU document discovery & HMAC sync
+        env:
+          SOURCE_ID: ${{ github.event.inputs.sourceId }}
+          API_BASE_URL: ${{ vars.API_BASE_URL || 'https://api.gtuapp.techwithjoshi.in/api/v1' }}
+          INGESTION_HMAC_SECRET: ${{ secrets.INGESTION_HMAC_SECRET }}
+        run: node scripts/run-discovery.mjs

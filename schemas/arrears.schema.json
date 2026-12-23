@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GTU Arrears Notification Manifest",
+  "type": "object",
+  "required": [
+    "arrearsId",
+    "noticeType",
+    "title",
+    "applicableBranches",
+    "applicableSemesters",
+    "sourceDocumentId",
+    "officialPdfUrl",
+    "verificationStatus",
+    "publicationStatus"
+  ],
+  "properties": {
+    "arrearsId": { "type": "string", "minLength": 1 },
+    "noticeType": { "type": "string", "enum": ["backlog_timetable", "registration", "circular", "eligibility"] },
+    "title": { "type": "string", "minLength": 1 },
+    "applicableBranches": { "type": "array", "items": { "type": "string" } },
+    "applicableSemesters": { "type": "array", "items": { "type": "integer", "minimum": 1, "maximum": 8 } },
+    "verificationStatus": { "type": "string", "enum": ["pending", "verified", "rejected"] },
+    "publicationStatus": { "type": "string", "enum": ["draft", "quarantined", "published", "superseded", "archived"] }
+  }
+}
