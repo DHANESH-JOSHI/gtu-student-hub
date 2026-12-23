@@ -1,13 +1,23 @@
 import crypto from 'node:crypto';
+import dns from 'node:dns';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fetchWithSafeRedirects } from '../ingestion/validators/ssrfGuard.mjs';
 import { validatePdfBuffer } from '../ingestion/validators/pdfValidator.mjs';
 import { extractLinksFromHtml } from '../ingestion/parsers/gtuHtmlParser.mjs';
+import {
+  parseCircularsApiResponse,
+  parseExamSchedulePracticalResponse,
+  parseExamScheduleSessions,
+  parseQuestionPapersApiResponse,
+} from '../ingestion/parsers/gtuApiParser.mjs';
 import { classifyArrearsNotice } from '../ingestion/parsers/arrearsClassifier.mjs';
+
+dns.setDefaultResultOrder('ipv4first');
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SOURCES_PATH = path.join(ROOT, 'ingestion/sources/gtu-sources.json');
+const MAX_PDFS_PER_SOURCE = Number.parseInt(process.env.MAX_PDFS_PER_SOURCE || '5', 10);
 
 async function postSyncWithRetry(apiBaseUrl, hmacSecret, payload, maxAttempts = 3) {
   const body = JSON.stringify(payload);
@@ -37,6 +47,52 @@ async function postSyncWithRetry(apiBaseUrl, hmacSecret, payload, maxAttempts = 
   return null;
 }
 
+async function collectCandidatesForSource(source) {
+  const allowedDomains = [source.domain, 'gtu.ac.in'];
+  const { response, finalUrl } = await fetchWithSafeRedirects(source.url, {
+    allowedDomains,
+  });
+
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status} from ${finalUrl}`);
+  }
+
+  if (source.parser === 'gtu-circulars-api') {
+    const json = await response.json();
+    return parseCircularsApiResponse(json, finalUrl);
+  }
+
+  if (source.parser === 'gtu-papers-api') {
+    const json = await response.json();
+    return parseQuestionPapersApiResponse(json, finalUrl);
+  }
+
+  if (source.parser === 'gtu-exam-schedule-api') {
+    const sessionsJson = await response.json();
+    const sessions = parseExamScheduleSessions(sessionsJson, finalUrl);
+    const activeSession = sessions[0];
+    if (!activeSession) return [];
+
+    const practicalRes = await fetchWithSafeRedirects(activeSession.practicalUrl, {
+      allowedDomains,
+    });
+    if (!practicalRes.response.ok) {
+      throw new Error(
+        `HTTP ${practicalRes.response.status} from ${practicalRes.finalUrl}`
+      );
+    }
+    const practicalJson = await practicalRes.response.json();
+    return parseExamSchedulePracticalResponse(practicalJson, {
+      sessionCode: activeSession.sessionCode,
+    });
+  }
+
+  const html = await response.text();
+  return extractLinksFromHtml(html, finalUrl).filter((l) =>
+    /\.pdf($|\?)/i.test(l.url)
+  );
+}
+
 async function main() {
   const sources = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8'));
   const targetSourceId = process.env.SOURCE_ID || null;
@@ -54,65 +110,68 @@ async function main() {
   for (const source of activeSources) {
     const jobId = `job-${source.sourceId}-${Date.now()}`;
     try {
-      const { response, finalUrl } = await fetchWithSafeRedirects(source.url, {
-        allowedDomains: [source.domain, 'gtu.ac.in'],
-      });
+      const candidates = await collectCandidatesForSource(source);
+      const selected = candidates.slice(0, MAX_PDFS_PER_SOURCE);
+      const settled = await Promise.all(
+        selected.map(async (link) => {
+          let pdfRes;
+          try {
+            pdfRes = await fetchWithSafeRedirects(link.url, {
+              allowedDomains: [source.domain, 'gtu.ac.in'],
+            });
+          } catch {
+            return null;
+          }
+          if (!pdfRes.response.ok) return null;
 
-      if (!response.ok) {
-        jobSummaries.push({
-          jobId,
-          sourceId: source.sourceId,
-          status: 'failed',
-          failureReason: `HTTP ${response.status} from ${finalUrl}`,
-        });
-        continue;
-      }
+          const buf = Buffer.from(await pdfRes.response.arrayBuffer());
+          const validation = validatePdfBuffer(buf, {
+            contentType: pdfRes.response.headers.get('content-type') || '',
+          });
 
-      const html = await response.text();
-      const links = extractLinksFromHtml(html, finalUrl).filter((l) =>
-        /\.pdf($|\?)/i.test(l.url)
+          const arrearsEval = classifyArrearsNotice({
+            title: link.title,
+            sourceCategory: source.supportedCategories[0] || 'circular',
+          });
+
+          const defaultCat = source.supportedCategories[0] || 'circular';
+          const category = arrearsEval.isArrears
+            ? 'arrears'
+            : defaultCat === 'question_paper' || defaultCat === 'academic_calendar'
+              ? defaultCat
+              : /\btime\s*table\b/i.test(link.title)
+                ? 'timetable'
+                : /\bsyllabus\b/i.test(link.title)
+                  ? 'syllabus'
+                  : defaultCat;
+
+          return {
+            sourceId: source.sourceId,
+            category,
+            title: link.title,
+            sourceUrl: pdfRes.finalUrl,
+            branchId: link.branchId ?? null,
+            semester: link.semester ?? null,
+            subjectCode: link.subjectCode ?? null,
+            academicYear: link.academicYear ?? null,
+            examSession: link.examSession ?? null,
+            permissionStatus: source.permissionStatus,
+            autoPublishEnabled: source.autoPublishEnabled,
+            validation,
+            arrearsEval,
+            discoveredAt: new Date().toISOString(),
+          };
+        })
       );
 
-      for (const link of links.slice(0, 25)) {
-        const pdfRes = await fetchWithSafeRedirects(link.url, {
-          allowedDomains: [source.domain, 'gtu.ac.in'],
-        });
-        if (!pdfRes.response.ok) continue;
-
-        const buf = Buffer.from(await pdfRes.response.arrayBuffer());
-        const validation = validatePdfBuffer(buf, {
-          contentType: pdfRes.response.headers.get('content-type') || '',
-        });
-
-        const arrearsEval = classifyArrearsNotice({
-          title: link.title,
-          sourceCategory: source.supportedCategories[0] || 'circular',
-        });
-
-        const category = arrearsEval.isArrears
-          ? 'arrears'
-          : /\btime\s*table\b/i.test(link.title)
-            ? 'timetable'
-            : source.supportedCategories[0] || 'circular';
-
-        discoveredItems.push({
-          sourceId: source.sourceId,
-          category,
-          title: link.title,
-          sourceUrl: pdfRes.finalUrl,
-          permissionStatus: source.permissionStatus,
-          autoPublishEnabled: source.autoPublishEnabled,
-          validation,
-          arrearsEval,
-          discoveredAt: new Date().toISOString(),
-        });
-      }
+      const validItems = settled.filter(Boolean);
+      discoveredItems.push(...validItems);
 
       jobSummaries.push({
         jobId,
         sourceId: source.sourceId,
         status: 'succeeded',
-        discoveredCount: links.length,
+        discoveredCount: validItems.length,
       });
     } catch (error) {
       jobSummaries.push({
@@ -124,21 +183,23 @@ async function main() {
     }
   }
 
+  let syncResult = null;
+  if (!dryRun) {
+    syncResult = await postSyncWithRetry(apiBaseUrl, hmacSecret, {
+      jobs: jobSummaries,
+      items: discoveredItems,
+    });
+  }
+
   console.log(
     JSON.stringify({
       dryRun,
       sourcesChecked: activeSources.length,
       itemsDiscovered: discoveredItems.length,
       jobSummaries,
+      syncResult,
     })
   );
-
-  if (!dryRun) {
-    await postSyncWithRetry(apiBaseUrl, hmacSecret, {
-      jobs: jobSummaries,
-      items: discoveredItems,
-    });
-  }
 }
 
 main().catch((err) => {

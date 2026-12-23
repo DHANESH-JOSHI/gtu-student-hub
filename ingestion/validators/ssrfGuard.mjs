@@ -1,6 +1,10 @@
 import net from 'node:net';
 
 const DEFAULT_ALLOWED_DOMAINS = ['gtu.ac.in'];
+const OFFICIAL_S3_HOST = 's3-ap-southeast-1.amazonaws.com';
+const OFFICIAL_S3_PREFIX = '/gtusitecirculars/';
+const DEFAULT_USER_AGENT =
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
 export function isPrivateOrReservedIp(ip) {
   if (net.isIPv4(ip)) {
@@ -73,7 +77,12 @@ export function assertSafeGtuUrl(
     throw new Error(`Blocked direct IP address host: ${host}`);
   }
 
-  if (!isAllowedDomain(host, allowedDomains)) {
+  const allowedByS3Bucket =
+    allowedDomains.includes('gtu.ac.in') &&
+    host === OFFICIAL_S3_HOST &&
+    parsed.pathname.startsWith(OFFICIAL_S3_PREFIX);
+
+  if (!allowedByS3Bucket && !isAllowedDomain(host, allowedDomains)) {
     throw new Error(`Blocked untrusted domain outside allowlist: ${host}`);
   }
 
@@ -101,8 +110,10 @@ export async function fetchWithSafeRedirects(
         redirect: 'manual',
         signal: controller.signal,
         headers: {
-          'User-Agent': 'GTUStudentHubBot/1.0 (+https://gtuapp.techwithjoshi.in)',
-          Accept: 'text/html,application/pdf,*/*;q=0.8',
+          'User-Agent': DEFAULT_USER_AGENT,
+          Accept: 'application/json,text/html,application/pdf,*/*;q=0.8',
+          'Accept-Language': 'en-IN,en-US;q=0.9,en;q=0.8',
+          Referer: 'https://www.gtu.ac.in/',
         },
       });
     } finally {
