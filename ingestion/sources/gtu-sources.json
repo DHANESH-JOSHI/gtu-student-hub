@@ -8,7 +8,7 @@
     "supportedCategories": ["circular", "arrears", "timetable"],
     "pollingIntervalHours": 6,
     "permissionStatus": "link_only",
-    "autoPublishEnabled": false,
+    "autoPublishEnabled": true,
     "isActive": true
   },
   {
@@ -20,7 +20,7 @@
     "supportedCategories": ["circular", "arrears", "timetable"],
     "pollingIntervalHours": 6,
     "permissionStatus": "link_only",
-    "autoPublishEnabled": false,
+    "autoPublishEnabled": true,
     "isActive": true
   },
   {
@@ -32,7 +32,7 @@
     "supportedCategories": ["academic_calendar"],
     "pollingIntervalHours": 24,
     "permissionStatus": "link_only",
-    "autoPublishEnabled": false,
+    "autoPublishEnabled": true,
     "isActive": true
   },
   {
@@ -44,7 +44,7 @@
     "supportedCategories": ["circular", "syllabus"],
     "pollingIntervalHours": 12,
     "permissionStatus": "link_only",
-    "autoPublishEnabled": false,
+    "autoPublishEnabled": true,
     "isActive": true
   },
   {
@@ -56,7 +56,31 @@
     "supportedCategories": ["question_paper"],
     "pollingIntervalHours": 12,
     "permissionStatus": "link_only",
-    "autoPublishEnabled": false,
+    "autoPublishEnabled": true,
+    "isActive": true
+  },
+  {
+    "sourceId": "gtu-question-papers-archive",
+    "name": "GTU 5-Year Question Papers Archive",
+    "domain": "www.gtu.ac.in",
+    "url": "https://www.gtu.ac.in/api/v1/question-papers/archive/search/?course=BE&session=S2026&page=1&page_size=25",
+    "parser": "gtu-papers-archive-api",
+    "supportedCategories": ["question_paper"],
+    "pollingIntervalHours": 24,
+    "permissionStatus": "link_only",
+    "autoPublishEnabled": true,
+    "isActive": true
+  },
+  {
+    "sourceId": "gtu-syllabus-portal",
+    "name": "GTU Syllabus & Teaching Scheme",
+    "domain": "www.gtu.ac.in",
+    "url": "https://www.gtu.ac.in/api/v1/public/syllabus/subjects/?course=BE&branch=07",
+    "parser": "gtu-syllabus-api",
+    "supportedCategories": ["syllabus"],
+    "pollingIntervalHours": 24,
+    "permissionStatus": "link_only",
+    "autoPublishEnabled": true,
     "isActive": true
   },
   {
@@ -68,7 +92,7 @@
     "supportedCategories": ["timetable", "arrears"],
     "pollingIntervalHours": 6,
     "permissionStatus": "link_only",
-    "autoPublishEnabled": false,
+    "autoPublishEnabled": true,
     "isActive": true
   }
 ]

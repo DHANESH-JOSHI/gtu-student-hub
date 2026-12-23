@@ -1,10 +1,42 @@
 [
-  { "semester": 1, "label": "Semester 1" },
-  { "semester": 2, "label": "Semester 2" },
-  { "semester": 3, "label": "Semester 3" },
-  { "semester": 4, "label": "Semester 4" },
-  { "semester": 5, "label": "Semester 5" },
-  { "semester": 6, "label": "Semester 6" },
-  { "semester": 7, "label": "Semester 7" },
-  { "semester": 8, "label": "Semester 8" }
+  {
+    "semester": 1,
+    "label": "Semester 1",
+    "_id": "6b2b9b9b459970be7981b079"
+  },
+  {
+    "semester": 2,
+    "label": "Semester 2",
+    "_id": "6b2b9b9b459970be7981b07a"
+  },
+  {
+    "semester": 3,
+    "label": "Semester 3",
+    "_id": "6b2b9b9b459970be7981b07b"
+  },
+  {
+    "semester": 4,
+    "label": "Semester 4",
+    "_id": "6b2b9b9b459970be7981b07c"
+  },
+  {
+    "semester": 5,
+    "label": "Semester 5",
+    "_id": "6b2b9b9b459970be7981b07d"
+  },
+  {
+    "semester": 6,
+    "label": "Semester 6",
+    "_id": "6b2b9b9b459970be7981b07e"
+  },
+  {
+    "semester": 7,
+    "label": "Semester 7",
+    "_id": "6b2b9b9b459970be7981b07f"
+  },
+  {
+    "semester": 8,
+    "label": "Semester 8",
+    "_id": "6b2b9b9b459970be7981b080"
+  }
 ]

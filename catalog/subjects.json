@@ -1,1 +1,4085 @@
-[]
+[
+  {
+    "subjectId": "BE01000011",
+    "subjectCode": "BE01000011",
+    "name": "Student Induction Program with essence of Indian Knowledge System",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b098"
+  },
+  {
+    "subjectId": "BE01000021",
+    "subjectCode": "BE01000021",
+    "name": "Physics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b099"
+  },
+  {
+    "subjectId": "BE01000031",
+    "subjectCode": "BE01000031",
+    "name": "Chemistry",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b09a"
+  },
+  {
+    "subjectId": "BE01000041",
+    "subjectCode": "BE01000041",
+    "name": "Mathematics-I",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b09b"
+  },
+  {
+    "subjectId": "BE01000051",
+    "subjectCode": "BE01000051",
+    "name": "Basic Electrical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b09c"
+  },
+  {
+    "subjectId": "BE01000061",
+    "subjectCode": "BE01000061",
+    "name": "Engineering Graphics & Design",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b09d"
+  },
+  {
+    "subjectId": "BE01000071",
+    "subjectCode": "BE01000071",
+    "name": "Design Thinking",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b09e"
+  },
+  {
+    "subjectId": "BE01000081",
+    "subjectCode": "BE01000081",
+    "name": "Basic Mechanical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b09f"
+  },
+  {
+    "subjectId": "BE01000111",
+    "subjectCode": "BE01000111",
+    "name": "Basic Electronics Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a0"
+  },
+  {
+    "subjectId": "BE01000121",
+    "subjectCode": "BE01000121",
+    "name": "Programming for Problem Solving",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a1"
+  },
+  {
+    "subjectId": "BE01000141",
+    "subjectCode": "BE01000141",
+    "name": "Universal Human Values",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a2"
+  },
+  {
+    "subjectId": "BE01000151",
+    "subjectCode": "BE01000151",
+    "name": "Contributor Personality Development Program",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a3"
+  },
+  {
+    "subjectId": "BE01000161",
+    "subjectCode": "BE01000161",
+    "name": "Integrated Personality Development Course",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a4"
+  },
+  {
+    "subjectId": "BE01000181",
+    "subjectCode": "BE01000181",
+    "name": "Digital Fabrication Workshop",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a5"
+  },
+  {
+    "subjectId": "BE01R00011",
+    "subjectCode": "BE01R00011",
+    "name": "Student Induction Program with essence of Indian Knowledge System",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a6"
+  },
+  {
+    "subjectId": "BE01R00021",
+    "subjectCode": "BE01R00021",
+    "name": "Physics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a7"
+  },
+  {
+    "subjectId": "BE01R00031",
+    "subjectCode": "BE01R00031",
+    "name": "Chemistry",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a8"
+  },
+  {
+    "subjectId": "BE01R00041",
+    "subjectCode": "BE01R00041",
+    "name": "Mathematics-I",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0a9"
+  },
+  {
+    "subjectId": "BE01R00051",
+    "subjectCode": "BE01R00051",
+    "name": "Basic Electrical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0aa"
+  },
+  {
+    "subjectId": "BE01R00061",
+    "subjectCode": "BE01R00061",
+    "name": "Engineering Graphics & Design",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ab"
+  },
+  {
+    "subjectId": "BE01R00071",
+    "subjectCode": "BE01R00071",
+    "name": "Design Thinking",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ac"
+  },
+  {
+    "subjectId": "BE01R00081",
+    "subjectCode": "BE01R00081",
+    "name": "Basic Mechanical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ad"
+  },
+  {
+    "subjectId": "BE01R00111",
+    "subjectCode": "BE01R00111",
+    "name": "Basic Electronics Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ae"
+  },
+  {
+    "subjectId": "BE01R00121",
+    "subjectCode": "BE01R00121",
+    "name": "Programming for Problem Solving",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0af"
+  },
+  {
+    "subjectId": "BE01R00141",
+    "subjectCode": "BE01R00141",
+    "name": "Universal Human Values",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b0"
+  },
+  {
+    "subjectId": "BE01R00151",
+    "subjectCode": "BE01R00151",
+    "name": "Contributor Personality Development Program",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b1"
+  },
+  {
+    "subjectId": "BE01R00161",
+    "subjectCode": "BE01R00161",
+    "name": "Integrated Personality Development Course",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b2"
+  },
+  {
+    "subjectId": "BE01R00181",
+    "subjectCode": "BE01R00181",
+    "name": "Digital Fabrication Workshop",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b3"
+  },
+  {
+    "subjectId": "BE01RR0021",
+    "subjectCode": "BE01RR0021",
+    "name": "Physics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b4"
+  },
+  {
+    "subjectId": "BE02000011",
+    "subjectCode": "BE02000011",
+    "name": "Mathematics – 2",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b5"
+  },
+  {
+    "subjectId": "BE02000021",
+    "subjectCode": "BE02000021",
+    "name": "English for Technical Communication",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b6"
+  },
+  {
+    "subjectId": "BE02000031",
+    "subjectCode": "BE02000031",
+    "name": "Intellectual Property Rights",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b7"
+  },
+  {
+    "subjectId": "BE02000041",
+    "subjectCode": "BE02000041",
+    "name": "Fundamental of AI",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b8"
+  },
+  {
+    "subjectId": "BE02000061",
+    "subjectCode": "BE02000061",
+    "name": "Industrial Safety and Standards",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2024-25",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0b9"
+  },
+  {
+    "subjectId": "BE02R00011",
+    "subjectCode": "BE02R00011",
+    "name": "Mathematics – 2",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ba"
+  },
+  {
+    "subjectId": "BE02R00021",
+    "subjectCode": "BE02R00021",
+    "name": "English for Technical Communication",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0bb"
+  },
+  {
+    "subjectId": "BE02R00031",
+    "subjectCode": "BE02R00031",
+    "name": "Intellectual Property Rights",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0bc"
+  },
+  {
+    "subjectId": "BE02R00041",
+    "subjectCode": "BE02R00041",
+    "name": "Fundamental of AI",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0bd"
+  },
+  {
+    "subjectId": "BE02R00061",
+    "subjectCode": "BE02R00061",
+    "name": "Industrial Safety and Standards",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0be"
+  },
+  {
+    "subjectId": "BE02R00071",
+    "subjectCode": "BE02R00071",
+    "name": "Standardization and Quality Ecosystem",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 2,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0bf"
+  },
+  {
+    "subjectId": "BE03000051",
+    "subjectCode": "BE03000051",
+    "name": "Professional Communication and Ethics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c0"
+  },
+  {
+    "subjectId": "BE03000061",
+    "subjectCode": "BE03000061",
+    "name": "Indian Constitution",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c1"
+  },
+  {
+    "subjectId": "BE03000071",
+    "subjectCode": "BE03000071",
+    "name": "Digital Fundamentals",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c2"
+  },
+  {
+    "subjectId": "BE03000081",
+    "subjectCode": "BE03000081",
+    "name": "Data Structures",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c3"
+  },
+  {
+    "subjectId": "BE03000091",
+    "subjectCode": "BE03000091",
+    "name": "Database Management System",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c4"
+  },
+  {
+    "subjectId": "BE03000251",
+    "subjectCode": "BE03000251",
+    "name": "Probability and Statistics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "civil_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c5"
+  },
+  {
+    "subjectId": "BE03R00241",
+    "subjectCode": "BE03R00241",
+    "name": "Indian Knowledge System for Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c6"
+  },
+  {
+    "subjectId": "BE04000101",
+    "subjectCode": "BE04000101",
+    "name": "Environmental Science, Sustainability and Renewable Energy",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c7"
+  },
+  {
+    "subjectId": "BE04000221",
+    "subjectCode": "BE04000221",
+    "name": "Operating System",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c8"
+  },
+  {
+    "subjectId": "BE04000231",
+    "subjectCode": "BE04000231",
+    "name": "Object Oriented Programming",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0c9"
+  },
+  {
+    "subjectId": "BE04000241",
+    "subjectCode": "BE04000241",
+    "name": "Analysis and Design of Algorithms",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ca"
+  },
+  {
+    "subjectId": "BE04000251",
+    "subjectCode": "BE04000251",
+    "name": "Computer Organization & Architecture",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0cb"
+  },
+  {
+    "subjectId": "BE04000261",
+    "subjectCode": "BE04000261",
+    "name": "Discrete Mathematics and Graph Theory",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2025-26",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0cc"
+  },
+  {
+    "subjectId": "BE05000011",
+    "subjectCode": "BE05000011",
+    "name": "Societal Internship",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0cd"
+  },
+  {
+    "subjectId": "BE05000131",
+    "subjectCode": "BE05000131",
+    "name": "Advanced Java Programming",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ce"
+  },
+  {
+    "subjectId": "BE05000171",
+    "subjectCode": "BE05000171",
+    "name": "Computer Networks",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0cf"
+  },
+  {
+    "subjectId": "BE05000181",
+    "subjectCode": "BE05000181",
+    "name": "Data Mining Techniques",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d0"
+  },
+  {
+    "subjectId": "BE05000231",
+    "subjectCode": "BE05000231",
+    "name": "Python for Data Science",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d1"
+  },
+  {
+    "subjectId": "BE05000261",
+    "subjectCode": "BE05000261",
+    "name": "System Software",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d2"
+  },
+  {
+    "subjectId": "BE05000281",
+    "subjectCode": "BE05000281",
+    "name": "Web Application Development",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d3"
+  },
+  {
+    "subjectId": "BE05000431",
+    "subjectCode": "BE05000431",
+    "name": "Energy Audit and Management",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d4"
+  },
+  {
+    "subjectId": "BE05000441",
+    "subjectCode": "BE05000441",
+    "name": "Application of Remote Sensing and GIS in Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d5"
+  },
+  {
+    "subjectId": "BE05000451",
+    "subjectCode": "BE05000451",
+    "name": "Occupational Health & Safety Management",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d6"
+  },
+  {
+    "subjectId": "BE05000471",
+    "subjectCode": "BE05000471",
+    "name": "Oil Hydraulics and Pneumatics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d7"
+  },
+  {
+    "subjectId": "BE05000481",
+    "subjectCode": "BE05000481",
+    "name": "Project Management",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d8"
+  },
+  {
+    "subjectId": "BE05000491",
+    "subjectCode": "BE05000491",
+    "name": "Introduction to Biomedical Technology",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0d9"
+  },
+  {
+    "subjectId": "BE05000501",
+    "subjectCode": "BE05000501",
+    "name": "Instrumentation and Measurement Techniques",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0da"
+  },
+  {
+    "subjectId": "BE05000521",
+    "subjectCode": "BE05000521",
+    "name": "Sustainability and Circularity in Textile Industry",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0db"
+  },
+  {
+    "subjectId": "BE05000531",
+    "subjectCode": "BE05000531",
+    "name": "Textile for Engineering Application",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0dc"
+  },
+  {
+    "subjectId": "BE05000541",
+    "subjectCode": "BE05000541",
+    "name": "Fundamental of Power Electronics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "mechanical_engineering",
+      "civil_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0dd"
+  },
+  {
+    "subjectId": "BE05000551",
+    "subjectCode": "BE05000551",
+    "name": "Microprocessor and Interfacing",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0de"
+  },
+  {
+    "subjectId": "BE05000561",
+    "subjectCode": "BE05000561",
+    "name": "Sustainable Energy Technology",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0df"
+  },
+  {
+    "subjectId": "BE05000571",
+    "subjectCode": "BE05000571",
+    "name": "Sustainable Polymers: Materials, Safety and Circular Economy",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e0"
+  },
+  {
+    "subjectId": "BE06000511",
+    "subjectCode": "BE06000511",
+    "name": "Theory of Computation",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e1"
+  },
+  {
+    "subjectId": "BE06000521",
+    "subjectCode": "BE06000521",
+    "name": "Agile Software Development & DevOps",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e2"
+  },
+  {
+    "subjectId": "BE06000531",
+    "subjectCode": "BE06000531",
+    "name": "Machine Learning",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e3"
+  },
+  {
+    "subjectId": "BE06000541",
+    "subjectCode": "BE06000541",
+    "name": "Information Security",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e4"
+  },
+  {
+    "subjectId": "BE06000551",
+    "subjectCode": "BE06000551",
+    "name": "Image Processing and Computer Vision",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e5"
+  },
+  {
+    "subjectId": "BE06000561",
+    "subjectCode": "BE06000561",
+    "name": "Introduction to Internet of Things",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e6"
+  },
+  {
+    "subjectId": "BE06000571",
+    "subjectCode": "BE06000571",
+    "name": "Mobile Application Development",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e7"
+  },
+  {
+    "subjectId": "BE06000671",
+    "subjectCode": "BE06000671",
+    "name": "Unit Operations in Chemical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e8"
+  },
+  {
+    "subjectId": "BE06000681",
+    "subjectCode": "BE06000681",
+    "name": "Introduction to Plastic Industrial Management",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0e9"
+  },
+  {
+    "subjectId": "BE06000691",
+    "subjectCode": "BE06000691",
+    "name": "Sustainability in Plastic Manufacturing",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ea"
+  },
+  {
+    "subjectId": "BE06000701",
+    "subjectCode": "BE06000701",
+    "name": "Principles of Electronic Communication",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0eb"
+  },
+  {
+    "subjectId": "BE06000711",
+    "subjectCode": "BE06000711",
+    "name": "Basics of Electric Vehicle",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ec"
+  },
+  {
+    "subjectId": "BE06000721",
+    "subjectCode": "BE06000721",
+    "name": "Fundamentals of Electric Vehicles",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ed"
+  },
+  {
+    "subjectId": "BE06000731",
+    "subjectCode": "BE06000731",
+    "name": "Artificial Intelligence in Healthcare",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ee"
+  },
+  {
+    "subjectId": "BE06000741",
+    "subjectCode": "BE06000741",
+    "name": "Fundamentals of PLC and SCADA",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0ef"
+  },
+  {
+    "subjectId": "BE06000751",
+    "subjectCode": "BE06000751",
+    "name": "Renewable Energy Sources",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f0"
+  },
+  {
+    "subjectId": "BE06000761",
+    "subjectCode": "BE06000761",
+    "name": "Engineering Economics and E-Business",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f1"
+  },
+  {
+    "subjectId": "BE06000771",
+    "subjectCode": "BE06000771",
+    "name": "High Performance Fiber",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f2"
+  },
+  {
+    "subjectId": "BE06000781",
+    "subjectCode": "BE06000781",
+    "name": "Textile Composite in Engineering Applications",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f3"
+  },
+  {
+    "subjectId": "BE06000791",
+    "subjectCode": "BE06000791",
+    "name": "Fundamentals of Semiconductor Package Manufacturing and Test",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f4"
+  },
+  {
+    "subjectId": "BE06000801",
+    "subjectCode": "BE06000801",
+    "name": "Waste Management Legislation",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f5"
+  },
+  {
+    "subjectId": "BE06000811",
+    "subjectCode": "BE06000811",
+    "name": "Fundamentals of Robotics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f6"
+  },
+  {
+    "subjectId": "BE06000841",
+    "subjectCode": "BE06000841",
+    "name": "Eco-friendly Polymers and Green Composites",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f7"
+  },
+  {
+    "subjectId": "BE06000851",
+    "subjectCode": "BE06000851",
+    "name": "Disaster Risk Reduction and Management",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2026-27",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f8"
+  },
+  {
+    "subjectId": "BE07000151",
+    "subjectCode": "BE07000151",
+    "name": "Deep Learning",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 7,
+    "scheme": "2027-28",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0f9"
+  },
+  {
+    "subjectId": "BE07000161",
+    "subjectCode": "BE07000161",
+    "name": "Computer Vision",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 7,
+    "scheme": "2027-28",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0fa"
+  },
+  {
+    "subjectId": "BE07000171",
+    "subjectCode": "BE07000171",
+    "name": "Cloud Computing",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 7,
+    "scheme": "2027-28",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0fb"
+  },
+  {
+    "subjectId": "BE07000181",
+    "subjectCode": "BE07000181",
+    "name": "Optimization Techniques for Machine Learning",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 7,
+    "scheme": "2027-28",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0fc"
+  },
+  {
+    "subjectId": "BE07000191",
+    "subjectCode": "BE07000191",
+    "name": "Ethical Hacking",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 7,
+    "scheme": "2027-28",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0fd"
+  },
+  {
+    "subjectId": "BE07000201",
+    "subjectCode": "BE07000201",
+    "name": "Industrial 4.0 and Industrial IOT",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 7,
+    "scheme": "2027-28",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b0fe"
+  },
+  {
+    "subjectId": "110001",
+    "subjectCode": "110001",
+    "name": "Chemistry",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b0ff"
+  },
+  {
+    "subjectId": "110002",
+    "subjectCode": "110002",
+    "name": "Communication Skills",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b100"
+  },
+  {
+    "subjectId": "110003",
+    "subjectCode": "110003",
+    "name": "Computer Programming and Utilization",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b101"
+  },
+  {
+    "subjectId": "110004",
+    "subjectCode": "110004",
+    "name": "Elements of Civil Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b102"
+  },
+  {
+    "subjectId": "110005",
+    "subjectCode": "110005",
+    "name": "Elements of Electrical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b103"
+  },
+  {
+    "subjectId": "110006",
+    "subjectCode": "110006",
+    "name": "Elements of Mechanical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b104"
+  },
+  {
+    "subjectId": "110007",
+    "subjectCode": "110007",
+    "name": "Environmental Studies",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b105"
+  },
+  {
+    "subjectId": "110010",
+    "subjectCode": "110010",
+    "name": "Mechanics of Solids",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b106"
+  },
+  {
+    "subjectId": "110011",
+    "subjectCode": "110011",
+    "name": "Physics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b107"
+  },
+  {
+    "subjectId": "110012",
+    "subjectCode": "110012",
+    "name": "Workshop",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b108"
+  },
+  {
+    "subjectId": "110013",
+    "subjectCode": "110013",
+    "name": "Engineering Graphics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b109"
+  },
+  {
+    "subjectId": "110014",
+    "subjectCode": "110014",
+    "name": "Calculus",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b10a"
+  },
+  {
+    "subjectId": "110015",
+    "subjectCode": "110015",
+    "name": "Vector Calculus and Linear Algebra",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b10b"
+  },
+  {
+    "subjectId": "1990001",
+    "subjectCode": "1990001",
+    "name": "Contributor Personality Development",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b10c"
+  },
+  {
+    "subjectId": "2110002",
+    "subjectCode": "2110002",
+    "name": "Communication Skills",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b10d"
+  },
+  {
+    "subjectId": "2110003",
+    "subjectCode": "2110003",
+    "name": "Computer Programming And Utilization",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b10e"
+  },
+  {
+    "subjectId": "2110005",
+    "subjectCode": "2110005",
+    "name": "Elements of Electrical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b10f"
+  },
+  {
+    "subjectId": "2110006",
+    "subjectCode": "2110006",
+    "name": "Elements of Mechanical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b110"
+  },
+  {
+    "subjectId": "2110007",
+    "subjectCode": "2110007",
+    "name": "Environmental Studies",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b111"
+  },
+  {
+    "subjectId": "2110011",
+    "subjectCode": "2110011",
+    "name": "Physics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b112"
+  },
+  {
+    "subjectId": "2110013",
+    "subjectCode": "2110013",
+    "name": "Engineering Graphics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b113"
+  },
+  {
+    "subjectId": "2110014",
+    "subjectCode": "2110014",
+    "name": "Calculus",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b114"
+  },
+  {
+    "subjectId": "2110015",
+    "subjectCode": "2110015",
+    "name": "Vector Calculus And Linear Algebra",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b115"
+  },
+  {
+    "subjectId": "2110016",
+    "subjectCode": "2110016",
+    "name": "Basic Electronics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b116"
+  },
+  {
+    "subjectId": "2110017",
+    "subjectCode": "2110017",
+    "name": "Electrical and Electronics Workshop",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b117"
+  },
+  {
+    "subjectId": "2990001",
+    "subjectCode": "2990001",
+    "name": "Contributor Personality Development",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "June 2013",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b118"
+  },
+  {
+    "subjectId": "3110001",
+    "subjectCode": "3110001",
+    "name": "Chemistry",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "Oct - 21",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b119"
+  },
+  {
+    "subjectId": "3110002",
+    "subjectCode": "3110002",
+    "name": "English",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b11a"
+  },
+  {
+    "subjectId": "3110003",
+    "subjectCode": "3110003",
+    "name": "Programming for Problem Solving",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b11b"
+  },
+  {
+    "subjectId": "3110005",
+    "subjectCode": "3110005",
+    "name": "Basic Electrical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b11c"
+  },
+  {
+    "subjectId": "3110006",
+    "subjectCode": "3110006",
+    "name": "Basic Mechanical Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b11d"
+  },
+  {
+    "subjectId": "3110007",
+    "subjectCode": "3110007",
+    "name": "Environmental Sciences",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b11e"
+  },
+  {
+    "subjectId": "3110012",
+    "subjectCode": "3110012",
+    "name": "Workshop/ Manufacturing Practices",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b11f"
+  },
+  {
+    "subjectId": "3110013",
+    "subjectCode": "3110013",
+    "name": "Engineering Graphics & Design",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b120"
+  },
+  {
+    "subjectId": "3110014",
+    "subjectCode": "3110014",
+    "name": "Mathematics - 1",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b121"
+  },
+  {
+    "subjectId": "3110015",
+    "subjectCode": "3110015",
+    "name": "Mathematics - 2",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b122"
+  },
+  {
+    "subjectId": "3110016",
+    "subjectCode": "3110016",
+    "name": "Basic Electronics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b123"
+  },
+  {
+    "subjectId": "3110017",
+    "subjectCode": "3110017",
+    "name": "Induction Program",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b124"
+  },
+  {
+    "subjectId": "3110018",
+    "subjectCode": "3110018",
+    "name": "Physics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 1,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b125"
+  },
+  {
+    "subjectId": "130002",
+    "subjectCode": "130002",
+    "name": "Advanced Engineering Mathematics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b126"
+  },
+  {
+    "subjectId": "130701",
+    "subjectCode": "130701",
+    "name": "Digital Logic Design",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b127"
+  },
+  {
+    "subjectId": "130702",
+    "subjectCode": "130702",
+    "name": "Data and File Structures",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b128"
+  },
+  {
+    "subjectId": "130703",
+    "subjectCode": "130703",
+    "name": "Database Management System",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b129"
+  },
+  {
+    "subjectId": "130704",
+    "subjectCode": "130704",
+    "name": "Computer Organization and Architecture",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b12a"
+  },
+  {
+    "subjectId": "131101",
+    "subjectCode": "131101",
+    "name": "Basic Electronics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b12b"
+  },
+  {
+    "subjectId": "2130002",
+    "subjectCode": "2130002",
+    "name": "Advance Engineering Mathematics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "June 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b12c"
+  },
+  {
+    "subjectId": "2130004",
+    "subjectCode": "2130004",
+    "name": "Engineering Economics and Management",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "June 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b12d"
+  },
+  {
+    "subjectId": "2130005",
+    "subjectCode": "2130005",
+    "name": "Design Engineering I-A",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "June 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b12e"
+  },
+  {
+    "subjectId": "2130702",
+    "subjectCode": "2130702",
+    "name": "Data structures",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "June 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b12f"
+  },
+  {
+    "subjectId": "2130703",
+    "subjectCode": "2130703",
+    "name": "Database Management Systems",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "June 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b130"
+  },
+  {
+    "subjectId": "2131004",
+    "subjectCode": "2131004",
+    "name": "Digital Electronics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "June 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b131"
+  },
+  {
+    "subjectId": "3130004",
+    "subjectCode": "3130004",
+    "name": "Effective Technical Communication",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b132"
+  },
+  {
+    "subjectId": "3130006",
+    "subjectCode": "3130006",
+    "name": "Probability and Statistics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b133"
+  },
+  {
+    "subjectId": "3130007",
+    "subjectCode": "3130007",
+    "name": "Indian Constitution",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b134"
+  },
+  {
+    "subjectId": "3130008",
+    "subjectCode": "3130008",
+    "name": "Design Engineering - I A",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2018-19",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b135"
+  },
+  {
+    "subjectId": "3130702",
+    "subjectCode": "3130702",
+    "name": "Data Structures",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b136"
+  },
+  {
+    "subjectId": "3130703",
+    "subjectCode": "3130703",
+    "name": "Database Management Systems",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b137"
+  },
+  {
+    "subjectId": "3130704",
+    "subjectCode": "3130704",
+    "name": "Digital Fundamentals",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 3,
+    "scheme": "2018-19",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b138"
+  },
+  {
+    "subjectId": "140001",
+    "subjectCode": "140001",
+    "name": "Mathematics-IV",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b139"
+  },
+  {
+    "subjectId": "140002",
+    "subjectCode": "140002",
+    "name": "Management-I",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b13a"
+  },
+  {
+    "subjectId": "140701",
+    "subjectCode": "140701",
+    "name": "Microprocessor And Interfacing",
+    "branchIds": [
+      "computer_engineering",
+      "electronics_communication",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b13b"
+  },
+  {
+    "subjectId": "140702",
+    "subjectCode": "140702",
+    "name": "Operating System",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b13c"
+  },
+  {
+    "subjectId": "140703",
+    "subjectCode": "140703",
+    "name": "Object Oriented Analysis Design And Uml",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b13d"
+  },
+  {
+    "subjectId": "140704",
+    "subjectCode": "140704",
+    "name": "Object Oriented Concepts And Programming",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b13e"
+  },
+  {
+    "subjectId": "140705",
+    "subjectCode": "140705",
+    "name": "Object Oriented Programming with C++",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b13f"
+  },
+  {
+    "subjectId": "2140002",
+    "subjectCode": "2140002",
+    "name": "Design Engineering - I B",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "Dec 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b140"
+  },
+  {
+    "subjectId": "2140702",
+    "subjectCode": "2140702",
+    "name": "Operating System",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "Dec 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b141"
+  },
+  {
+    "subjectId": "2140705",
+    "subjectCode": "2140705",
+    "name": "Object Oriented Programming With C++",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "Dec 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b142"
+  },
+  {
+    "subjectId": "2140706",
+    "subjectCode": "2140706",
+    "name": "Numerical and Statistical Methods for Computer Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "Dec 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b143"
+  },
+  {
+    "subjectId": "2140707",
+    "subjectCode": "2140707",
+    "name": "Computer Organization",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "Dec 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b144"
+  },
+  {
+    "subjectId": "2140709",
+    "subjectCode": "2140709",
+    "name": "Computer Networks",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "Dec 2014",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b145"
+  },
+  {
+    "subjectId": "3140005",
+    "subjectCode": "3140005",
+    "name": "Design Engineering 1 B",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2018-19",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b146"
+  },
+  {
+    "subjectId": "3140702",
+    "subjectCode": "3140702",
+    "name": "Operating System",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2018-19",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b147"
+  },
+  {
+    "subjectId": "3140705",
+    "subjectCode": "3140705",
+    "name": "Object Oriented Programming -I",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2018-19",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b148"
+  },
+  {
+    "subjectId": "3140707",
+    "subjectCode": "3140707",
+    "name": "Computer Organization & Architecture",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2018-19",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b149"
+  },
+  {
+    "subjectId": "3140708",
+    "subjectCode": "3140708",
+    "name": "Discrete Mathematics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2018-19",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b14a"
+  },
+  {
+    "subjectId": "3140709",
+    "subjectCode": "3140709",
+    "name": "Principles of Economics and Management",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 4,
+    "scheme": "2018-19",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b14b"
+  },
+  {
+    "subjectId": "150001",
+    "subjectCode": "150001",
+    "name": "Management - II",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b14c"
+  },
+  {
+    "subjectId": "150701",
+    "subjectCode": "150701",
+    "name": "Advance Processors",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b14d"
+  },
+  {
+    "subjectId": "150702",
+    "subjectCode": "150702",
+    "name": "Computer Network",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b14e"
+  },
+  {
+    "subjectId": "150703",
+    "subjectCode": "150703",
+    "name": "Design and Analysis of Algorithms",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b14f"
+  },
+  {
+    "subjectId": "150704",
+    "subjectCode": "150704",
+    "name": "Object Oriented Programming With Java",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b150"
+  },
+  {
+    "subjectId": "150705",
+    "subjectCode": "150705",
+    "name": "Seminar",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b151"
+  },
+  {
+    "subjectId": "150706",
+    "subjectCode": "150706",
+    "name": "Visual Basic Applications and Programming",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b152"
+  },
+  {
+    "subjectId": "2150001",
+    "subjectCode": "2150001",
+    "name": "Design Engineering - II A",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b153"
+  },
+  {
+    "subjectId": "2150002",
+    "subjectCode": "2150002",
+    "name": "Institute Elective - Cyber Security",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b154"
+  },
+  {
+    "subjectId": "2150003",
+    "subjectCode": "2150003",
+    "name": "Institute Elective - Diaster Management",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b155"
+  },
+  {
+    "subjectId": "2150703",
+    "subjectCode": "2150703",
+    "name": "Analysis and Design of Algorithms",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b156"
+  },
+  {
+    "subjectId": "2150704",
+    "subjectCode": "2150704",
+    "name": "Object Oriented Programming using JAVA",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b157"
+  },
+  {
+    "subjectId": "2150707",
+    "subjectCode": "2150707",
+    "name": "Microprocessor and Interfacing",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b158"
+  },
+  {
+    "subjectId": "2150708",
+    "subjectCode": "2150708",
+    "name": "System Programming",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b159"
+  },
+  {
+    "subjectId": "3150001",
+    "subjectCode": "3150001",
+    "name": "Design Engineering - II A",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b15a"
+  },
+  {
+    "subjectId": "3150004",
+    "subjectCode": "3150004",
+    "name": "Contributor Personality Development Program",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b15b"
+  },
+  {
+    "subjectId": "3150005",
+    "subjectCode": "3150005",
+    "name": "Integrated Personality Development Course",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b15c"
+  },
+  {
+    "subjectId": "3150703",
+    "subjectCode": "3150703",
+    "name": "Analysis and Design of Algorithms",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b15d"
+  },
+  {
+    "subjectId": "3150709",
+    "subjectCode": "3150709",
+    "name": "Professional ethics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b15e"
+  },
+  {
+    "subjectId": "3150710",
+    "subjectCode": "3150710",
+    "name": "Computer Networks",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b15f"
+  },
+  {
+    "subjectId": "3150711",
+    "subjectCode": "3150711",
+    "name": "Software Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b160"
+  },
+  {
+    "subjectId": "3150712",
+    "subjectCode": "3150712",
+    "name": "Computer Graphics",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b161"
+  },
+  {
+    "subjectId": "3150713",
+    "subjectCode": "3150713",
+    "name": "Python for Data Science",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b162"
+  },
+  {
+    "subjectId": "3150714",
+    "subjectCode": "3150714",
+    "name": "Cyber Security",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "June 2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b163"
+  },
+  {
+    "subjectId": "noc24-cs113",
+    "subjectCode": "noc24-cs113",
+    "name": "The Joy of Computing using Python",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "July 2024",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b164"
+  },
+  {
+    "subjectId": "noc24-cs121",
+    "subjectCode": "noc24-cs121",
+    "name": "Cyber Security and Privacy/Introduction to Internet of Things",
+    "branchIds": [
+      "computer_engineering",
+      "electronics_communication"
+    ],
+    "semester": 5,
+    "scheme": "July 2024",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b165"
+  },
+  {
+    "subjectId": "noc24-cs126",
+    "subjectCode": "noc24-cs126",
+    "name": "Design & Implementation of Human-Computer Interfaces",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "July 2024",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b166"
+  },
+  {
+    "subjectId": "noc25-cs103",
+    "subjectCode": "noc25-cs103",
+    "name": "The Joy of Computing using Python",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology"
+    ],
+    "semester": 5,
+    "scheme": "July 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b167"
+  },
+  {
+    "subjectId": "noc25-cs19",
+    "subjectCode": "noc25-cs19",
+    "name": "Business analytics and data mining Modeling using R",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "January 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b168"
+  },
+  {
+    "subjectId": "noc25-cs32",
+    "subjectCode": "noc25-cs32",
+    "name": "Foundations of Cyber Physical Systems",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "January 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b169"
+  },
+  {
+    "subjectId": "noc25-cs69",
+    "subjectCode": "noc25-cs69",
+    "name": "The Joy of Computing using Python",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "January 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b16a"
+  },
+  {
+    "subjectId": "noc25-mg154",
+    "subjectCode": "noc25-mg154",
+    "name": "Advanced R Programming for Data Analytics in Business",
+    "branchIds": [
+      "computer_engineering"
+    ],
+    "semester": 5,
+    "scheme": "July 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b16b"
+  },
+  {
+    "subjectId": "noc26-cs136",
+    "subjectCode": "noc26-cs136",
+    "name": "The Joy of Computing using Python",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "July 2026",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b16c"
+  },
+  {
+    "subjectId": "noc26-cs84",
+    "subjectCode": "noc26-cs84",
+    "name": "The Joy of Computing using Python",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electrical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "January 2026",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b16d"
+  },
+  {
+    "subjectId": "noc26-mg122",
+    "subjectCode": "noc26-mg122",
+    "name": "Advanced R Programming for Data Analytics in Busine",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "July 2026",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b16e"
+  },
+  {
+    "subjectId": "noc26-mg139",
+    "subjectCode": "noc26-mg139",
+    "name": "Digital Marketing in the AI era - Part 1",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "July 2026",
+    "isActive": true,
+    "_id": "6b2b9ba0459970be7981b16f"
+  },
+  {
+    "subjectId": "noc26-mg64",
+    "subjectCode": "noc26-mg64",
+    "name": "Business Analytics and Data Mining Modeling using R",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 5,
+    "scheme": "January 2026",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b170"
+  },
+  {
+    "subjectId": "160701",
+    "subjectCode": "160701",
+    "name": "Software Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b171"
+  },
+  {
+    "subjectId": "160702",
+    "subjectCode": "160702",
+    "name": "Information Security",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b172"
+  },
+  {
+    "subjectId": "160703",
+    "subjectCode": "160703",
+    "name": "Computer Graphics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b173"
+  },
+  {
+    "subjectId": "160704",
+    "subjectCode": "160704",
+    "name": "Theory Of Computation",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b174"
+  },
+  {
+    "subjectId": "160705",
+    "subjectCode": "160705",
+    "name": "Web Application Development",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b175"
+  },
+  {
+    "subjectId": "160706",
+    "subjectCode": "160706",
+    "name": "System Programming",
+    "branchIds": [
+      "computer_engineering"
+    ],
+    "semester": 6,
+    "scheme": "2008-09",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b176"
+  },
+  {
+    "subjectId": "2160001",
+    "subjectCode": "2160001",
+    "name": "Design Engineering - II B",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b177"
+  },
+  {
+    "subjectId": "2160701",
+    "subjectCode": "2160701",
+    "name": "Software Engineering",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b178"
+  },
+  {
+    "subjectId": "2160703",
+    "subjectCode": "2160703",
+    "name": "Computer Graphics",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b179"
+  },
+  {
+    "subjectId": "2160704",
+    "subjectCode": "2160704",
+    "name": "Theory of Computation",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b17a"
+  },
+  {
+    "subjectId": "2160707",
+    "subjectCode": "2160707",
+    "name": "Advanced Java",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b17b"
+  },
+  {
+    "subjectId": "2160708",
+    "subjectCode": "2160708",
+    "name": "Web Technology",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b17c"
+  },
+  {
+    "subjectId": "2160709",
+    "subjectCode": "2160709",
+    "name": "Embedded & VLSI Design",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b17d"
+  },
+  {
+    "subjectId": "2160710",
+    "subjectCode": "2160710",
+    "name": "Distributed operating system",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b17e"
+  },
+  {
+    "subjectId": "2160711",
+    "subjectCode": "2160711",
+    "name": ".Net Technology",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec 2015",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b17f"
+  },
+  {
+    "subjectId": "3160001",
+    "subjectCode": "3160001",
+    "name": "Design Engineering II B",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b180"
+  },
+  {
+    "subjectId": "3160002",
+    "subjectCode": "3160002",
+    "name": "Contributor Personality Development Program",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b181"
+  },
+  {
+    "subjectId": "3160003",
+    "subjectCode": "3160003",
+    "name": "Integrated Personality Development Course",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "electronics_communication",
+      "mechanical_engineering",
+      "civil_engineering",
+      "electrical_engineering",
+      "chemical_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b182"
+  },
+  {
+    "subjectId": "3160704",
+    "subjectCode": "3160704",
+    "name": "Theory of Computation",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b183"
+  },
+  {
+    "subjectId": "3160707",
+    "subjectCode": "3160707",
+    "name": "Advanced Java Programming",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b184"
+  },
+  {
+    "subjectId": "3160712",
+    "subjectCode": "3160712",
+    "name": "Microprocessor and Interfacing",
+    "branchIds": [
+      "computer_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b185"
+  },
+  {
+    "subjectId": "3160713",
+    "subjectCode": "3160713",
+    "name": "Web Programming",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b186"
+  },
+  {
+    "subjectId": "3160714",
+    "subjectCode": "3160714",
+    "name": "Data Mining",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b187"
+  },
+  {
+    "subjectId": "3160715",
+    "subjectCode": "3160715",
+    "name": "System Software",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b188"
+  },
+  {
+    "subjectId": "3160716",
+    "subjectCode": "3160716",
+    "name": "IOT and applications",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b189"
+  },
+  {
+    "subjectId": "3160717",
+    "subjectCode": "3160717",
+    "name": "Data Visualization",
+    "branchIds": [
+      "computer_engineering"
+    ],
+    "semester": 6,
+    "scheme": "Dec-2020",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b18a"
+  },
+  {
+    "subjectId": "noc24-cs119",
+    "subjectCode": "noc24-cs119",
+    "name": "Software Engineering",
+    "branchIds": [
+      "computer_engineering"
+    ],
+    "semester": 6,
+    "scheme": "July 2024",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b18b"
+  },
+  {
+    "subjectId": "noc24-cs85",
+    "subjectCode": "noc24-cs85",
+    "name": "Practical Cyber Security for Cyber Security Practitioners",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "July 2024",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b18c"
+  },
+  {
+    "subjectId": "noc24-mg113",
+    "subjectCode": "noc24-mg113",
+    "name": "Advanced R Programming for Data Analytics in Business/Learning Analytics Tools",
+    "branchIds": [
+      "computer_engineering",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "July 2024",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b18d"
+  },
+  {
+    "subjectId": "noc25-bt81",
+    "subjectCode": "noc25-bt81",
+    "name": "Next Generation Sequencing Technologies : Data Analysis and Applications",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology"
+    ],
+    "semester": 6,
+    "scheme": "July 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b18e"
+  },
+  {
+    "subjectId": "noc25-cs09",
+    "subjectCode": "noc25-cs09",
+    "name": "Business Intelligence & Analytics",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "January 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b18f"
+  },
+  {
+    "subjectId": "noc25-cs143",
+    "subjectCode": "noc25-cs143",
+    "name": "Computer Vision",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology"
+    ],
+    "semester": 6,
+    "scheme": "July 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b190"
+  },
+  {
+    "subjectId": "noc25-cs38",
+    "subjectCode": "noc25-cs38",
+    "name": "Human Computer Interaction",
+    "branchIds": [
+      "computer_engineering",
+      "information_technology",
+      "computer_science_engineering"
+    ],
+    "semester": 6,
+    "scheme": "January 2025",
+    "isActive": false,
+    "_id": "6b2b9ba0459970be7981b191"
+  }
+]

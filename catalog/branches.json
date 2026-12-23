@@ -1,1 +1,137 @@
-[]
+[
+  {
+    "branchId": "computer_engineering",
+    "code": "07",
+    "name": "Computer Engineering",
+    "shortName": "CE",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b089"
+  },
+  {
+    "branchId": "information_technology",
+    "code": "16",
+    "name": "Information Technology",
+    "shortName": "IT",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b08a"
+  },
+  {
+    "branchId": "electronics_communication",
+    "code": "11",
+    "name": "Electronics & Communication Engineering",
+    "shortName": "EC",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b08b"
+  },
+  {
+    "branchId": "mechanical_engineering",
+    "code": "19",
+    "name": "Mechanical Engineering",
+    "shortName": "ME",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b08c"
+  },
+  {
+    "branchId": "civil_engineering",
+    "code": "06",
+    "name": "Civil Engineering",
+    "shortName": "CL",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b08d"
+  },
+  {
+    "branchId": "electrical_engineering",
+    "code": "09",
+    "name": "Electrical Engineering",
+    "shortName": "EE",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b08e"
+  },
+  {
+    "branchId": "chemical_engineering",
+    "code": "05",
+    "name": "Chemical Engineering",
+    "shortName": "CH",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b08f"
+  },
+  {
+    "branchId": "computer_science_engineering",
+    "code": "31",
+    "name": "Computer Science & Engineering",
+    "shortName": "CSE",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b090"
+  },
+  {
+    "branchId": "aeronautical_engineering",
+    "code": "01",
+    "name": "Aeronautical Engineering",
+    "shortName": "AE",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b091"
+  },
+  {
+    "branchId": "automobile_engineering",
+    "code": "02",
+    "name": "Automobile Engineering",
+    "shortName": "AU",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b092"
+  },
+  {
+    "branchId": "biomedical_engineering",
+    "code": "03",
+    "name": "Biomedical Engineering",
+    "shortName": "BM",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b093"
+  },
+  {
+    "branchId": "electrical_electronics_engineering",
+    "code": "08",
+    "name": "Electrical & Electronics Engineering",
+    "shortName": "EEE",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b094"
+  },
+  {
+    "branchId": "instrumentation_control",
+    "code": "17",
+    "name": "Instrumentation & Control Engineering",
+    "shortName": "IC",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b095"
+  },
+  {
+    "branchId": "mechatronics_engineering",
+    "code": "20",
+    "name": "Mechatronics Engineering",
+    "shortName": "MC",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b096"
+  },
+  {
+    "branchId": "artificial_intelligence_ds",
+    "code": "43",
+    "name": "Artificial Intelligence And Data Science",
+    "shortName": "AIDS",
+    "degree": "BE",
+    "isActive": true,
+    "_id": "6b2b9b9d459970be7981b097"
+  }
+]
