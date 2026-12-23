@@ -1,4 +1,4 @@
-# DHANESHJOSHI/gtu-student-hub
+# DHANESH-JOSHI/gtu-student-hub
 
 Public content manifest & ingestion repository for **GTU Student Hub** (TechWithJoshi Private Limited).
 
